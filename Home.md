@@ -40,7 +40,7 @@ Date range is currently hard-coded for 3 last months.
 
 Scatterplot of cycle times of all valid and completed issues. Blue are stories, Red are bugs.
 
-50%, 70%, 85% and 95% are calculated and displayed. Either are horizontal lines or as labels bellow the chart. Due to bug in charting library, it is not possible to display the values next to the horizontal lines themselves.
+50%, 70%, 85% and 95% are calculated and displayed. Either as horizontal lines or as labels bellow the chart. Due to bug in charting library, it is not possible to display the values next to the horizontal lines themselves.
 
 ### Cycle time histogram 
 
