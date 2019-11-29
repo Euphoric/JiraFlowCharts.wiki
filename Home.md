@@ -4,6 +4,8 @@ Jira flow metrics is a WPF .NET application designed to query issues from Jira t
 
 ## Usage
 
+Download latest release from [Releases](https://github.com/Euphoric/JiraFlowCharts/releases).
+
 The application requires .NET 4.7.2 installed to work correctly.
 
 The release a simple ZIP file with binaries. There is no installer yet. Simply extract the files anywhere. Start the application using **JiraFlowMetrics.exe**
