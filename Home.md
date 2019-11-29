@@ -16,7 +16,7 @@ The local cache exist primarily as performance optimization, as querying necessa
 
 ### Story filtering
 
-Right now, there is hard-coded filter where only specific issues are used. These are stories of Type _Story _or _Bug_, which's Resolution is not _Cancelled _or _Duplicate _and which's Status _Withdrawn _or _On Hold_.
+Right now, there is hard-coded filter where only specific issues are used. These are stories of Type _Story_ or _Bug_, which's Resolution is not _Cancelled_ or _Duplicate_ and which's Status _Withdrawn_ or _On Hold_.
 
 ### Story state and filtering
 
