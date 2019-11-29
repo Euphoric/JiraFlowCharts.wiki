@@ -16,6 +16,8 @@ The local cache exist primarily as performance optimization, as querying necessa
 
 Only currently supports single project. Updating for multiple projects will create corrupted data.
 
+![Update screen](https://github.com/Euphoric/JiraFlowCharts/blob/master/docs/images/screen_update.png)
+
 ### Story filtering
 
 Right now, there is hard-coded filter where only specific issues are used. These are stories of Type _Story_ or _Bug_, which's Resolution is not _Cancelled_ or _Duplicate_ and which's Status _Withdrawn_ or _On Hold_. Issues that fit this filter are marked as _valid_.
@@ -26,9 +28,13 @@ One difficulty of analyzing state transitions and cycle time is that states can 
 
 Another difficulty is that stories can be set to states that don't indicate any work or activity. Reset states is list of such states. Once issue is set to this state, all of it's progress is reset and starts again. This can happen multiple times.
 
+![Story filtering screen](https://github.com/Euphoric/JiraFlowCharts/blob/master/docs/images/screen_filtering.png)
+
 ### Issue grid
 
 Display all issues and their values in grid. Started, Ended and Duration are start, end and length of cycle time.
+
+![Issues grid screen](https://github.com/Euphoric/JiraFlowCharts/blob/master/docs/images/screen_issues_grid.png)
 
 ### Cumulative flow diagram
 
@@ -36,20 +42,30 @@ Displays cumulative flow diagram of all filtered states.
 
 Date range is currently hard-coded for 3 last months.
 
+![Cumulative flow diagram screen](https://github.com/Euphoric/JiraFlowCharts/blob/master/docs/images/screen_cumulative_flow.png)
+
 ### Cycle time scatterplot
 
 Scatterplot of cycle times of all valid and completed issues. Blue are stories, Red are bugs.
 
 50%, 70%, 85% and 95% are calculated and displayed. Either as horizontal lines or as labels bellow the chart. Due to bug in charting library, it is not possible to display the values next to the horizontal lines themselves.
 
+![Cycle time scatterplot screen](https://github.com/Euphoric/JiraFlowCharts/blob/master/docs/images/screen_cycletime_scatterplot.png)
+
 ### Cycle time histogram 
 
 Histogram of cycle times of all valid and completed issues. 
+
+![Cycle time histogram screen](https://github.com/Euphoric/JiraFlowCharts/blob/master/docs/images/screen_cycletime_histogram.png)
 
 ### Story point vs. cycle time
 
 Displays relations between cycle times and estimated story points. Cycle times are grouped according to story points and displayed with count, average cycle time, 5%, 25%, 75% and 95% of cycle times.
 
+![Story point vs. cycle time screen](https://github.com/Euphoric/JiraFlowCharts/blob/master/docs/images/screen_storypoint_vs_cycletime.png)
+
 ### Simulation
 
 A monte-carlo simulation based on cycle times and issue creation rate. When run, shows histogram of how long would it take to finish given count of stories.
+
+![Simulation screen](https://github.com/Euphoric/JiraFlowCharts/blob/master/docs/images/screen_simulation.png)
