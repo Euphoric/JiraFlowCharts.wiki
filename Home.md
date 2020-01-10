@@ -60,6 +60,12 @@ Histogram of cycle times of all valid and completed issues.
 
 ![Cycle time histogram screen](https://github.com/Euphoric/JiraFlowCharts/blob/master/docs/images/screen_cycletime_histogram.png)
 
+### Cycle time and throughput history
+
+Display history of how cycle time and throughput changed through time. Each day represents cycle times (50%, 70%, 85%, 95%) of a past period. Throughput is how many issues were finished in that same period. Right now, the displayed period is a year and the calculation window is 3 months.
+
+![Cycle time and throughput history](https://github.com/Euphoric/JiraFlowCharts/blob/master/docs/images/screen_cycletime_throughput_history.png)
+
 ### Story point vs. cycle time
 
 Displays relations between cycle times and estimated story points. Cycle times are grouped according to story points and displayed with count, average cycle time, 5%, 25%, 75% and 95% of cycle times.
